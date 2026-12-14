@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | RecipeFinder</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-container">
+    <a href="index.html" class="brand"><span class="brand-icon">🍃</span>RecipeFinder</a>
+    <button class="menu-toggle" aria-label="Open menu">☰</button>
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="ingredients.html">Find Recipes</a>
+      <a href="all-recipes.html">Our Recipes</a>
+      <a href="about.html">About</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="page-banner">
+  <div class="container">
+    <span class="eyebrow">💌 GET IN TOUCH</span>
+    <h1>Contact <span>Us</span></h1>
+    <p>Have a suggestion or feedback? We would love to hear from you.</p>
+  </div>
+</section>
+
+<main class="section">
+  <div class="container contact-layout">
+
+    <div class="reveal">
+      <span class="eyebrow">LET'S CONNECT</span>
+      <h2 style="font:700 35px Poppins;color:var(--green-dark);margin:15px 0">
+        We'd Love to <span style="color:var(--orange)">Hear From You!</span>
+      </h2>
+      <p class="muted">
+        Share your thoughts, suggestions or feedback about RecipeFinder.
+        Your ideas can help us make the experience better.
+      </p>
+
+      <div class="feature-card" style="margin-top:25px">
+        <div class="feature-icon">🌱</div>
+        <h3>Keep Exploring</h3>
+        <p>Discover new food ideas and enjoy your cooking journey with us.</p>
+      </div>
+    </div>
+
+    <div class="panel reveal">
+      <h2 style="margin-bottom:18px">Send Us a Message</h2>
+
+      <form class="contact-form" action="save_contact.php" method="POST">
+  <input type="text" name="name" placeholder="Your Name" required>
+  <input type="email" name="email" placeholder="Your Email" required>
+  <input type="text" name="subject" placeholder="Subject" required>
+  <textarea name="message" placeholder="Write your message..." required></textarea>
+  <button type="submit" class="btn btn-primary">Send Message →</button>
+</form>
+    </div>
+
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-content">
+      <div><h2>🍃 RecipeFinder</h2><p>Discover something delicious every day.</p></div>
+      <div><p><a href="index.html">Home</a></p><p><a href="all-recipes.html">Our Recipes</a></p></div>
+    </div>
+    <div class="footer-bottom">© 2026 RecipeFinder. All rights reserved.</div>
+  </div>
+</footer>
+
+</body>
+</html>

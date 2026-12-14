@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find My Recipe | RecipeFinder</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header class="site-header">
+  <div class="container nav-container">
+    <a href="index.html" class="brand"><span class="brand-icon">🍃</span>RecipeFinder</a>
+    <button class="menu-toggle" aria-label="Open menu">☰</button>
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="ingredients.html" class="active">Find Recipes</a>
+      <a href="all-recipes.html" >Our Recipes</a>
+      <a href="about.html" >About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="find-page">
+
+    <section class="find-hero">
+        <div class="find-hero-content">
+            <span class="find-tag">YOUR KITCHEN, YOUR CHOICE</span>
+            <h1>Let's Find Something <span>Delicious!</span></h1>
+            <p>Tell us what you feel like eating and what ingredients you have.</p>
+        </div>
+        <div class="find-hero-icon">🥗</div>
+    </section>
+
+    <!-- CATEGORY SECTION -->
+    <section class="find-section">
+        <div class="find-heading">
+            <span class="find-step">STEP 01</span>
+            <h2>What would you like to cook?</h2>
+            <p>Choose the type of food you're craving today.</p>
+        </div>
+
+        <div class="category-grid">
+
+            <button class="category-card selected" data-category="Indian Veg">
+                <span class="category-icon">🥘</span>
+                <strong>Indian Veg</strong>
+                <small>Desi favourites</small>
+            </button>
+
+            <button class="category-card" data-category="Chinese">
+                <span class="category-icon">🥡</span>
+                <strong>Chinese</strong>
+                <small>Noodles & more</small>
+            </button>
+
+            <button class="category-card" data-category="Western">
+                <span class="category-icon">🍝</span>
+                <strong>Western</strong>
+                <small>Global flavours</small>
+            </button>
+
+            <button class="category-card" data-category="Non-Veg">
+                <span class="category-icon">🍗</span>
+                <strong>Non-Veg</strong>
+                <small>Non-vegetarian meals</small>
+            </button>
+
+            <button class="category-card" data-category="South Indian">
+                <span class="category-icon">🥞</span>
+                <strong>South Indian</strong>
+                <small>Dosa, idli & more</small>
+            </button>
+
+            <button class="category-card" data-category="Dessert">
+                <span class="category-icon">🍰</span>
+                <strong>Desserts</strong>
+                <small>Sweet cravings</small>
+            </button>
+
+            <button class="category-card" data-category="Light Food">
+                <span class="category-icon">🥗</span>
+                <strong>Light Food</strong>
+                <small>Soups & salads</small>
+            </button>
+
+            <button class="category-card" data-category="All Categories">
+                <span class="category-icon">🍽️</span>
+                <strong>Anything!</strong>
+                <small>Explore everything</small>
+            </button>
+
+        </div>
+    </section>
+
+    <!-- INGREDIENT SECTION -->
+    <section class="find-section ingredient-section">
+
+        <div class="find-heading">
+            <span class="find-step">STEP 02</span>
+            <h2>What's in your kitchen?</h2>
+            <p>Select ingredients you already have or add your own.</p>
+        </div>
+
+        <div class="ingredient-search-box">
+            <i class="fas fa-search"></i>
+            <input type="text" id="ingredientSearch"
+                   placeholder="Search ingredients...">
+            <button id="clearSearch" type="button">Clear</button>
+        </div>
+
+        <div class="suggestion-heading">
+            <h3>Suggested Ingredients</h3>
+            <span>Choose as many as you want</span>
+        </div>
+
+        <div class="ingredient-list" id="ingredientList">
+
+            <button class="ingredient-chip" data-ingredient="Potato">🥔 Potato</button>
+            <button class="ingredient-chip" data-ingredient="Tomato">🍅 Tomato</button>
+            <button class="ingredient-chip" data-ingredient="Onion">🧅 Onion</button>
+            <button class="ingredient-chip" data-ingredient="Capsicum">🫑 Capsicum</button>
+            <button class="ingredient-chip" data-ingredient="Carrot">🥕 Carrot</button>
+            <button class="ingredient-chip" data-ingredient="Cucumber">🥒 Cucumber</button>
+            <button class="ingredient-chip" data-ingredient="Spinach">🥬 Spinach</button>
+            <button class="ingredient-chip" data-ingredient="Cauliflower">🥦 Cauliflower</button>
+            <button class="ingredient-chip" data-ingredient="Peas">🟢 Peas</button>
+            <button class="ingredient-chip" data-ingredient="Corn">🌽 Corn</button>
+
+            <button class="ingredient-chip" data-ingredient="Paneer">🧀 Paneer</button>
+            <button class="ingredient-chip" data-ingredient="Milk">🥛 Milk</button>
+            <button class="ingredient-chip" data-ingredient="Cheese">🧀 Cheese</button>
+            <button class="ingredient-chip" data-ingredient="Curd">🥣 Curd</button>
+            <button class="ingredient-chip" data-ingredient="Butter">🧈 Butter</button>
+            <button class="ingredient-chip" data-ingredient="Egg">🥚 Egg</button>
+            <button class="ingredient-chip" data-ingredient="Chicken">🍗 Chicken</button>
+
+            <button class="ingredient-chip" data-ingredient="Rice">🍚 Rice</button>
+            <button class="ingredient-chip" data-ingredient="Wheat Flour">🌾 Wheat Flour</button>
+            <button class="ingredient-chip" data-ingredient="Pasta">🍝 Pasta</button>
+            <button class="ingredient-chip" data-ingredient="Noodles">🍜 Noodles</button>
+            <button class="ingredient-chip" data-ingredient="Bread">🍞 Bread</button>
+            <button class="ingredient-chip" data-ingredient="Oats">🥣 Oats</button>
+            <button class="ingredient-chip" data-ingredient="Lentils">🫘 Lentils</button>
+
+            <button class="ingredient-chip" data-ingredient="Salt">🧂 Salt</button>
+            <button class="ingredient-chip" data-ingredient="Sugar">🍬 Sugar</button>
+            <button class="ingredient-chip" data-ingredient="Black Pepper">🌶️ Black Pepper</button>
+            <button class="ingredient-chip" data-ingredient="Turmeric">🟡 Turmeric</button>
+            <button class="ingredient-chip" data-ingredient="Garam Masala">🌶️ Garam Masala</button>
+            <button class="ingredient-chip" data-ingredient="Soy Sauce">🥢 Soy Sauce</button>
+            <button class="ingredient-chip" data-ingredient="Garlic">🧄 Garlic</button>
+            <button class="ingredient-chip" data-ingredient="Ginger">🫚 Ginger</button>
+            <button class="ingredient-chip" data-ingredient="Lemon">🍋 Lemon</button>
+            <button class="ingredient-chip" data-ingredient="Olive Oil">🫒 Olive Oil</button>
+
+        </div>
+
+        <p class="no-ingredients" id="noIngredients">
+            No ingredients found. Try another name!
+        </p>
+
+        <!-- CUSTOM INGREDIENT -->
+        <div class="custom-ingredient-box">
+            <div>
+                <h3>Can't find your ingredient?</h3>
+                <p>Add any ingredient you have in mind.</p>
+            </div>
+
+            <div class="custom-input-row">
+                <input type="text" id="customIngredient"
+                       placeholder="Enter your ingredient...">
+                <button type="button" id="addIngredient">
+                    <i class="fas fa-plus"></i> Add
+                </button>
+            </div>
+        </div>
+
+        <!-- SELECTED INGREDIENTS -->
+        <div class="selected-box">
+            <div class="selected-title">
+                <div>
+                    <h3>Your Selected Ingredients</h3>
+                    <p>These are the ingredients you've added.</p>
+                </div>
+
+                <button type="button" id="clearIngredients">
+                    Clear All
+                </button>
+            </div>
+
+            <div class="selected-list" id="selectedIngredients">
+                <p class="empty-message">Your selected ingredients will appear here.</p>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- FIND BUTTON -->
+    <section class="find-action">
+        <div>
+            <h2>Ready to discover something delicious?</h2>
+            <p>Your recipe journey starts here.</p>
+        </div>
+
+        <button type="button" id="findRecipesBtn">
+            Find My Recipes <i class="fas fa-arrow-right"></i>
+        </button>
+    </section>
+
+    <div class="find-message" id="findMessage"></div>
+
+</main>
+
+<footer class="footer">
+    <p>© 2026 RecipeFinder. Made with ❤️ for food lovers.</p>
+</footer>
+
+<script src="js/script.js"></script>
+<script src="js/find-recipe.js"></script>
+
+</body>
+</html>

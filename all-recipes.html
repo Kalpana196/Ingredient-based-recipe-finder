@@ -1,0 +1,397 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Recipes | RecipeFinder</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-container">
+    <a href="index.html" class="brand"><span class="brand-icon">🍃</span>RecipeFinder</a>
+    <button class="menu-toggle" aria-label="Open menu">☰</button>
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="ingredients.html">Find Recipes</a>
+      <a href="all-recipes.html" class="active">Our Recipes</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="page-banner">
+  <div class="container">
+    <span class="eyebrow">❤️ MADE WITH LOVE</span>
+    <h1>Our Special <span>Recipes</span></h1>
+    <p>Explore our collection of 50 delicious homemade recipes.</p>
+  </div>
+</section>
+
+<main class="section">
+  <div class="container">
+
+    <div class="recipe-toolbar">
+      <div>
+        <h2 style="color:var(--green-dark);font-family:Poppins">Explore Our Collection</h2>
+        <p class="muted">Find something delicious to cook today.</p>
+      </div>
+      <input type="search" id="recipeSearch" class="recipe-search" placeholder="🔍 Search a recipe...">
+    </div>
+
+    <div class="filter-bar">
+      <button class="filter-btn active" data-category="all">All Recipes</button>
+      <button class="filter-btn" data-category="breakfast">Breakfast</button>
+      <button class="filter-btn" data-category="main">Main Course</button>
+      <button class="filter-btn" data-category="snacks">Snacks</button>
+      <button class="filter-btn" data-category="dessert">Desserts</button>
+      <button class="filter-btn" data-category="drinks">Drinks & Soup</button>
+    </div>
+
+    <div class="recipe-grid">
+
+      <article class="recipe-card" data-name="Vegetable Poha" data-category="breakfast" data-steps="[]">
+        <div class="recipe-sticker">🍋</div>
+        <h3>Vegetable Poha</h3>
+        <button data-open-recipe>View Cooking Steps →</button>
+      </article>
+
+      <article class="recipe-card" data-name="Paneer Butter Masala" data-category="main" data-steps="[]">
+        <div class="recipe-sticker">🧀</div>
+        <h3>Paneer Butter Masala</h3>
+        <button data-open-recipe>View Cooking Steps →</button>
+      </article>
+
+      <article class="recipe-card" data-name="Veg Sandwich" data-category="snacks" data-steps="[]">
+        <div class="recipe-sticker">🥪</div>
+        <h3>Veg Sandwich</h3>
+        <button data-open-recipe>View Cooking Steps →</button>
+      </article>
+
+      <article class="recipe-card" data-name="Masala Dosa" data-category="breakfast" data-steps="[]">
+        <div class="recipe-sticker">🥞</div>
+        <h3>Masala Dosa</h3>
+        <button data-open-recipe>View Cooking Steps →</button>
+      </article>
+
+      <article class="recipe-card" data-name="Veg Fried Rice" data-category="main" data-steps="[]">
+        <div class="recipe-sticker">🍚</div>
+        <h3>Veg Fried Rice</h3>
+        <button data-open-recipe>View Cooking Steps →</button>
+      </article>
+
+      <article class="recipe-card" data-name="Aloo Paratha" data-category="breakfast" data-steps="[]">
+        <div class="recipe-sticker">🫓</div>
+        <h3>Aloo Paratha</h3>
+        <button data-open-recipe>View Cooking Steps →</button>
+      </article>
+
+      <article class="recipe-card" data-name="Chole Masala" data-category="main" data-steps="[]">
+        <div class="recipe-sticker">🫘</div>
+        <h3>Chole Masala</h3>
+        <button data-open-recipe>View Cooking Steps →</button>
+      </article>
+
+      <article class="recipe-card" data-name="White Sauce Pasta" data-category="main" data-steps="[]">
+        <div class="recipe-sticker">🍝</div>
+        <h3>White Sauce Pasta</h3>
+        <button data-open-recipe>View Cooking Steps →</button>
+      </article>
+
+      <article class="recipe-card" data-name="Fruit Salad" data-category="snacks" data-steps="[]">
+        <div class="recipe-sticker">🍓</div>
+        <h3>Fruit Salad</h3>
+        <button data-open-recipe>View Cooking Steps →</button>
+      </article>
+
+      <article class="recipe-card" data-name="Besan Chilla" data-category="breakfast" data-steps="[]">
+        <div class="recipe-sticker">🥞</div>
+        <h3>Besan Chilla</h3>
+        <button data-open-recipe>View Cooking Steps →</button>
+      </article>
+
+      <article class="recipe-card" data-name="Paneer Tikka" data-category="snacks" data-steps="[]">
+        <div class="recipe-sticker">🧀</div>
+        <h3>Paneer Tikka</h3>
+        <button data-open-recipe>View Cooking Steps →</button>
+      </article>
+
+      <article class="recipe-card" data-name="Dal Tadka" data-category="main" data-steps="[]">
+        <div class="recipe-sticker">🍲</div>
+        <h3>Dal Tadka</h3>
+        <button data-open-recipe>View Cooking Steps →</button>
+      </article>
+
+      <article class="recipe-card" data-name="Chocolate Mug Cake" data-category="dessert" data-steps="[]">
+        <div class="recipe-sticker">🍫</div>
+        <h3>Chocolate Mug Cake</h3>
+        <button data-open-recipe>View Cooking Steps →</button>
+      </article>
+
+      <article class="recipe-card" data-name="Banana Pancakes" data-category="breakfast" data-steps="[]">
+        <div class="recipe-sticker">🍌</div>
+        <h3>Banana Pancakes</h3>
+        <button data-open-recipe>View Cooking Steps →</button>
+      </article>
+
+      <article class="recipe-card" data-name="Cucumber Raita" data-category="main" data-steps="[]">
+        <div class="recipe-sticker">🥒</div>
+        <h3>Cucumber Raita</h3>
+        <button data-open-recipe>View Cooking Steps →</button>
+      </article>
+
+      <article class="recipe-card" data-name="Gulab Jamun" data-category="dessert" data-steps="[]">
+        <div class="recipe-sticker">🍮</div>
+        <h3>Gulab Jamun</h3>
+        <button data-open-recipe>View Cooking Steps →</button>
+      </article>
+
+      <article class="recipe-card" data-name="Idli Sambar" data-category="breakfast" data-steps="[]">
+        <div class="recipe-sticker">🥥</div>
+        <h3>Idli Sambar</h3>
+        <button data-open-recipe>View Cooking Steps →</button>
+      </article>
+
+      <article class="recipe-card" data-name="Vegetable Upma" data-category="breakfast" data-steps="[]">
+        <div class="recipe-sticker">🥣</div>
+        <h3>Vegetable Upma</h3>
+        <button data-open-recipe>View Cooking Steps →</button>
+      </article>
+
+      <article class="recipe-card" data-name="Pav Bhaji" data-category="snacks" data-steps="[]">
+        <div class="recipe-sticker">🍞</div>
+        <h3>Pav Bhaji</h3>
+        <button data-open-recipe>View Cooking Steps →</button>
+      </article>
+
+      <article class="recipe-card" data-name="Veg Manchurian" data-category="snacks" data-steps="[]">
+        <div class="recipe-sticker">🥢</div>
+        <h3>Veg Manchurian</h3>
+        <button data-open-recipe>View Cooking Steps →</button>
+      </article>
+
+      <article class="recipe-card" data-name="Rajma Chawal" data-category="main" data-steps="[]">
+        <div class="recipe-sticker">🍛</div>
+        <h3>Rajma Chawal</h3>
+        <button data-open-recipe>View Cooking Steps →</button>
+      </article>
+
+      <article class="recipe-card" data-name="Matar Paneer" data-category="main" data-steps="[]">
+        <div class="recipe-sticker">🟢</div>
+        <h3>Matar Paneer</h3>
+        <button data-open-recipe>View Cooking Steps →</button>
+      </article>
+
+      <article class="recipe-card" data-name="Aloo Gobi" data-category="main" data-steps="[]">
+        <div class="recipe-sticker">🥔</div>
+        <h3>Aloo Gobi</h3>
+        <button data-open-recipe>View Cooking Steps →</button>
+      </article>
+
+      <article class="recipe-card" data-name="Palak Paneer" data-category="main" data-steps="[]">
+        <div class="recipe-sticker">🥬</div>
+        <h3>Palak Paneer</h3>
+        <button data-open-recipe>View Cooking Steps →</button>
+      </article>
+
+      <article class="recipe-card" data-name="Vegetable Pulao" data-category="main" data-steps="[]">
+        <div class="recipe-sticker">🍚</div>
+        <h3>Vegetable Pulao</h3>
+        <button data-open-recipe>View Cooking Steps →</button>
+      </article>
+
+      <article class="recipe-card" data-name="Corn Cheese Sandwich" data-category="snacks" data-steps="[]">
+        <div class="recipe-sticker">🌽</div>
+        <h3>Corn Cheese Sandwich</h3>
+        <button data-open-recipe>View Cooking Steps →</button>
+      </article>
+
+      <article class="recipe-card" data-name="Tomato Soup" data-category="drinks" data-steps="[]">
+        <div class="recipe-sticker">🍅</div>
+        <h3>Tomato Soup</h3>
+        <button data-open-recipe>View Cooking Steps →</button>
+      </article>
+
+      <article class="recipe-card" data-name="Mushroom Masala" data-category="main" data-steps="[]">
+        <div class="recipe-sticker">🍄</div>
+        <h3>Mushroom Masala</h3>
+        <button data-open-recipe>View Cooking Steps →</button>
+      </article>
+
+      <article class="recipe-card" data-name="Vegetable Momos" data-category="snacks" data-steps="[]">
+        <div class="recipe-sticker">🥟</div>
+        <h3>Vegetable Momos</h3>
+        <button data-open-recipe>View Cooking Steps →</button>
+      </article>
+
+      <article class="recipe-card" data-name="Dhokla" data-category="snacks" data-steps="[]">
+        <div class="recipe-sticker">🟨</div>
+        <h3>Dhokla</h3>
+        <button data-open-recipe>View Cooking Steps →</button>
+      </article>
+
+      <article class="recipe-card" data-name="Vegetable Khichdi" data-category="main" data-steps="[]">
+        <div class="recipe-sticker">🥣</div>
+        <h3>Vegetable Khichdi</h3>
+        <button data-open-recipe>View Cooking Steps →</button>
+      </article>
+
+      <article class="recipe-card" data-name="Jeera Rice" data-category="main" data-steps="[]">
+        <div class="recipe-sticker">🍚</div>
+        <h3>Jeera Rice</h3>
+        <button data-open-recipe>View Cooking Steps →</button>
+      </article>
+
+      <article class="recipe-card" data-name="Malai Kofta" data-category="main" data-steps="[]">
+        <div class="recipe-sticker">🍛</div>
+        <h3>Malai Kofta</h3>
+        <button data-open-recipe>View Cooking Steps →</button>
+      </article>
+
+      <article class="recipe-card" data-name="Kadai Paneer" data-category="main" data-steps="[]">
+        <div class="recipe-sticker">🧀</div>
+        <h3>Kadai Paneer</h3>
+        <button data-open-recipe>View Cooking Steps →</button>
+      </article>
+
+      <article class="recipe-card" data-name="Aloo Tikki" data-category="snacks" data-steps="[]">
+        <div class="recipe-sticker">🥔</div>
+        <h3>Aloo Tikki</h3>
+        <button data-open-recipe>View Cooking Steps →</button>
+      </article>
+
+      <article class="recipe-card" data-name="Onion Pakora" data-category="snacks" data-steps="[]">
+        <div class="recipe-sticker">🧅</div>
+        <h3>Onion Pakora</h3>
+        <button data-open-recipe>View Cooking Steps →</button>
+      </article>
+
+      <article class="recipe-card" data-name="Mango Lassi" data-category="drinks" data-steps="[]">
+        <div class="recipe-sticker">🥭</div>
+        <h3>Mango Lassi</h3>
+        <button data-open-recipe>View Cooking Steps →</button>
+      </article>
+
+      <article class="recipe-card" data-name="Carrot Halwa" data-category="dessert" data-steps="[]">
+        <div class="recipe-sticker">🥕</div>
+        <h3>Carrot Halwa</h3>
+        <button data-open-recipe>View Cooking Steps →</button>
+      </article>
+
+      <article class="recipe-card" data-name="Rice Kheer" data-category="dessert" data-steps="[]">
+        <div class="recipe-sticker">🥛</div>
+        <h3>Rice Kheer</h3>
+        <button data-open-recipe>View Cooking Steps →</button>
+      </article>
+
+      <article class="recipe-card" data-name="Shahi Paneer" data-category="main" data-steps="[]">
+        <div class="recipe-sticker">🍲</div>
+        <h3>Shahi Paneer</h3>
+        <button data-open-recipe>View Cooking Steps →</button>
+      </article>
+
+      <article class="recipe-card" data-name="Veg Hakka Noodles" data-category="main" data-steps="[]">
+        <div class="recipe-sticker">🍜</div>
+        <h3>Veg Hakka Noodles</h3>
+        <button data-open-recipe>View Cooking Steps →</button>
+      </article>
+
+      <article class="recipe-card" data-name="Stuffed Capsicum" data-category="main" data-steps="[]">
+        <div class="recipe-sticker">🫑</div>
+        <h3>Stuffed Capsicum</h3>
+        <button data-open-recipe>View Cooking Steps →</button>
+      </article>
+
+      <article class="recipe-card" data-name="Moong Dal Chilla" data-category="breakfast" data-steps="[]">
+        <div class="recipe-sticker">🥞</div>
+        <h3>Moong Dal Chilla</h3>
+        <button data-open-recipe>View Cooking Steps →</button>
+      </article>
+
+      <article class="recipe-card" data-name="Sprouts Salad" data-category="snacks" data-steps="[]">
+        <div class="recipe-sticker">🥗</div>
+        <h3>Sprouts Salad</h3>
+        <button data-open-recipe>View Cooking Steps →</button>
+      </article>
+
+      <article class="recipe-card" data-name="Chocolate Brownie" data-category="dessert" data-steps="[]">
+        <div class="recipe-sticker">🍫</div>
+        <h3>Chocolate Brownie</h3>
+        <button data-open-recipe>View Cooking Steps →</button>
+      </article>
+
+      <article class="recipe-card" data-name="Apple Milkshake" data-category="drinks" data-steps="[]">
+        <div class="recipe-sticker">🍎</div>
+        <h3>Apple Milkshake</h3>
+        <button data-open-recipe>View Cooking Steps →</button>
+      </article>
+
+      <article class="recipe-card" data-name="Garlic Bread" data-category="snacks" data-steps="[]">
+        <div class="recipe-sticker">🍞</div>
+        <h3>Garlic Bread</h3>
+        <button data-open-recipe>View Cooking Steps →</button>
+      </article>
+
+      <article class="recipe-card" data-name="Veg Biryani" data-category="main" data-steps="[]">
+        <div class="recipe-sticker">🍛</div>
+        <h3>Veg Biryani</h3>
+        <button data-open-recipe>View Cooking Steps →</button>
+      </article>
+
+      <article class="recipe-card" data-name="Paneer Bhurji" data-category="main" data-steps="[]">
+        <div class="recipe-sticker">🧀</div>
+        <h3>Paneer Bhurji</h3>
+        <button data-open-recipe>View Cooking Steps →</button>
+      </article>
+
+      <article class="recipe-card" data-name="Sweet Corn Soup" data-category="drinks" data-steps="[]">
+        <div class="recipe-sticker">🌽</div>
+        <h3>Sweet Corn Soup</h3>
+        <button data-open-recipe>View Cooking Steps →</button>
+      </article>
+
+      <article class="recipe-card" data-name="Rasgulla" data-category="dessert" data-steps="[]">
+        <div class="recipe-sticker">🍡</div>
+        <h3>Rasgulla</h3>
+        <button data-open-recipe>View Cooking Steps →</button>
+      </article>
+
+    </div>
+  </div>
+</main>
+
+
+<div class="modal">
+  <div class="modal-content">
+    <button class="modal-close" aria-label="Close">×</button>
+    <h2 id="modalTitle">Recipe Name</h2>
+
+    <h3 style="color:var(--green);margin:15px 0">
+      Required Ingredients
+    </h3>
+    <ul id="modalIngredients"></ul>
+
+    <h3 style="color:var(--green);margin:15px 0">
+      Cooking Steps
+    </h3>
+    <ol id="modalSteps"></ol>
+  </div>
+</div>
+
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-content">
+      <div><h2>🍃 RecipeFinder</h2><p>Discover something delicious every day.</p></div>
+      <div><p><a href="index.html">Home</a></p><p><a href="ingredients.html">Find Recipes</a></p></div>
+    </div>
+    <div class="footer-bottom">© 2026 RecipeFinder. All rights reserved.</div>
+  </div>
+</footer>
+
+</body>
+</html>
